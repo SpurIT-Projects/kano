@@ -1,0 +1,183 @@
+{
+  "company_name": "KANO",
+  "full_name": "Сеть стоматологических клиник KANO",
+  "legal_entities": [
+    {
+      "name": "ООО «Альма-Дент»",
+      "UNP": "191764142",
+      "address": {
+        "legal": "220114, Республика Беларусь, г. Минск, пр. Независимости, 92, пом. 16",
+        "actual": "220114, Республика Беларусь, г. Минск, пр. Независимости, 92, пом. 16"
+      },
+      "banking_details": {
+        "account": "BY20 МТВК 3012 0001 0933 0012 7266",
+        "currency": "BYN",
+        "swift": "МТВКВY22",
+        "bank_name": "ЗАО \"МТБанк\"",
+        "bank_address": "220113, г.Минск, ул.Толстого, 10",
+        "bank_unp": "10039490"
+      }
+    },
+    {
+      "name": "ООО «ПраймДентПлюс»",
+      "UNP": "192560263",
+      "address": {
+        "legal": "220062, г. Минск, пр-т. Победителей, 104, пом.14, офис 202",
+        "actual": "220062, г. Минск, пр-т. Победителей, 104, пом.14, офис 202"
+      },
+      "banking_details": {
+        "account": "BY74 МТВК 3012 0001 0933 0012 7264",
+        "currency": "BYN",
+        "swift": "МТВКВY22",
+        "bank_name": "ЗАО \"МТБанк\"",
+        "bank_address": "220113, г.Минск, ул.Толстого, 10",
+        "bank_unp": "10039490"
+      }
+    }
+  ],
+  "locations": [
+    {
+      "name": "Клиника KANO на пр-т Независимости",
+      "address": "220114, Республика Беларусь, г. Минск, пр. Независимости, 92, пом. 16",
+      "phone": "+375 17 353-82-84",
+      "email": "info@kano.by",
+      "working_hours": {
+        "reception": "09:00 - 12:00, первый вторник месяца",
+        "general": "09:00 - 21:00"
+      },
+      "legal_entity": "ООО «Альма-Дент»"
+    },
+    {
+      "name": "Клиника KANO на пр-т Победителей",
+      "address": "220062, г. Минск, пр-т. Победителей, 104, пом.14, офис 202",
+      "phone": "+375 17 300-06-33",
+      "email": "info@kano.by",
+      "working_hours": {
+        "reception": "09:00 - 12:00, первый вторник месяца",
+        "general": "09:00 - 21:00"
+      },
+      "legal_entity": "ООО «ПраймДентПлюс»"
+    }
+  ],
+  "contact_info": {
+    "main_phone": "+375 17 7430",
+    "email": "info@kano.by",
+    "website": "https://kano.by/",
+    "social_media": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": ""
+    }
+  },
+  "business_info": {
+    "founded_year": 2010,
+    "years_in_business": 14,
+    "industry": "Стоматология и медицинские услуги",
+    "specialization": "Дентальная имплантация, протезирование, лечение зубов",
+    "target_market": "Беларусь и международные пациенты",
+    "international_patients_from": [
+      "Россия",
+      "Казахстан",
+      "Прибалтика",
+      "Западная Европа",
+      "США",
+      "более 50 стран мира"
+    ]
+  },
+  "services": [
+    {
+      "name": "Имплантация зубов",
+      "description": "Восстановление утраченных зубов с помощью современных имплантов",
+      "price_from": "1200 BYN"
+    },
+    {
+      "name": "Виниры",
+      "description": "Керамические виниры для создания идеальной улыбки",
+      "price_from": "800 BYN"
+    },
+    {
+      "name": "Брекеты",
+      "description": "Исправление прикуса с помощью различных брекет-систем",
+      "price_from": "2500 BYN"
+    },
+    {
+      "name": "Протезирование",
+      "description": "Восстановление функции и эстетики зубов",
+      "price_from": "600 BYN"
+    },
+    {
+      "name": "Хирургия",
+      "description": "Хирургические вмешательства любой сложности",
+      "price_from": "150 BYN"
+    },
+    {
+      "name": "Отбеливание",
+      "description": "Профессиональное отбеливание зубов",
+      "price_from": "300 BYN"
+    }
+  ],
+  "licenses": [
+    {
+      "type": "Лицензия на осуществление медицинской деятельности",
+      "entity": "ООО «Альма-Дент»",
+      "document_url": "https://kano.by/assets/docs/licensealma-dent.pdf"
+    },
+    {
+      "type": "Лицензия на осуществление медицинской деятельности",
+      "entity": "ООО «ПраймДентПлюс»",
+      "document_url": "https://kano.by/assets/docs/licence-prime-dent.pdf"
+    }
+  ],
+  "key_personnel": [
+    {
+      "name": "Зельвербицкий А.В.",
+      "position": "Врач-стоматолог-хирург-имплантолог",
+      "experience_years": 15,
+      "location": "пр. Независимости, 92"
+    },
+    {
+      "name": "Вербицкая Е.А.",
+      "position": "Врач-стоматолог-терапевт",
+      "experience_years": 12,
+      "location": "пр-т. Победителей, 104"
+    }
+  ],
+  "achievements": [
+    "#1 в Беларуси по дентальной имплантации",
+    "Высочайший уровень удовлетворенности пациентов",
+    "Пациенты из более 50 стран мира",
+    "Индивидуальный подход к каждому пациенту",
+    "Современные технологии и оборудование",
+    "Опытная команда врачей"
+  ],
+  "verified_sources": [
+    {
+      "type": "Официальный сайт",
+      "url": "https://kano.by/",
+      "verified_date": "2024-09-18"
+    },
+    {
+      "type": "Правовая информация",
+      "url": "https://kano.by/o-klinike/pravovaya-informacziya/",
+      "verified_date": "2024-09-18"
+    },
+    {
+      "type": "Реестр предприятий",
+      "url": "https://statuspro.by/cabinet/unp/ooo-kano-unp-193248922",
+      "verified_date": "2024-09-18"
+    }
+  ],
+  "quality_indicators": {
+    "patient_satisfaction": "95%+",
+    "international_recognition": true,
+    "modern_equipment": true,
+    "experienced_team": true,
+    "individual_approach": true
+  },
+  "meta_information": {
+    "last_updated": "2024-09-18",
+    "data_source": "Official website and legal documents",
+    "validation_status": "Verified",
+    "notes": "Данные получены с официального сайта компании и правовых документов"
+  }
+}
